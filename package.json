@@ -62,7 +62,7 @@
     "effect": "^3.22.6",
     "deepmerge-ts": "^8.0.2",
     "next/postcss": "^8.5.35",
-    "@joshwooding/vite-plugin-react-docgen-typescript/glob": "^14.0.9"
+    "**/@joshwooding/vite-plugin-react-docgen-typescript/glob": "^14.0.9"
   },
   "overrides": {
     "effect": "^3.22.6",

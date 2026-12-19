@@ -5,3 +5,4 @@ bin
 *storybook.log
 storybook-static
 tsconfig.tsbuildinfo
+.env*.local
